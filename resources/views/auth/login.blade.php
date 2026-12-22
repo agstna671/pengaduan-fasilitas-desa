@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#f3f2e9">
     <title>Login Pengelola — SI-PANDU Desa Mlekang</title>
+    <link rel="icon" type="image/png" href="{{ asset('images/desa/logo-demak.png') }}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -96,18 +97,18 @@
 
         .brand-symbol {
             width: 49px;
-            height: 49px;
+            height: 55px;
             display: grid;
             place-items: center;
-            color: #ffffff;
-            background: var(--header-ink);
-            border: 1px solid var(--header-ink);
-            border-radius: 14px;
+            flex-shrink: 0;
         }
 
-        .brand-symbol svg {
-            width: 26px;
-            height: 26px;
+        .brand-logo-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            filter: drop-shadow(0 3px 8px rgba(31, 41, 36, 0.16));
         }
 
         .brand-divider {
@@ -605,6 +606,11 @@
                 display: none;
             }
 
+            .brand-symbol {
+                width: 42px;
+                height: 48px;
+            }
+
             .brand-name {
                 font-size: 18px;
             }
@@ -681,15 +687,12 @@
 
             <div class="brand">
 
-                <div class="brand-symbol" aria-hidden="true">
-                    <svg viewBox="0 0 28 28" fill="none"
-                         stroke="currentColor" stroke-width="2"
-                         stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M4.5 13.5 14 5.5l9.5 8"/>
-                        <path d="M7.5 12v8.5c0 .8.7 1.5 1.5 1.5h10c.8 0 1.5-.7 1.5-1.5V12"/>
-                        <circle cx="14" cy="15.8" r="3.6"/>
-                        <path d="m12.4 15.9 1.1 1.1 2.2-2.3"/>
-                    </svg>
+                <div class="brand-symbol">
+                    <img
+                        src="{{ asset('images/desa/logo-demak.png') }}"
+                        alt="Logo Kabupaten Demak"
+                        class="brand-logo-img"
+                    >
                 </div>
 
                 <div class="brand-divider"></div>
